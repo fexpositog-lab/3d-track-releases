@@ -24,7 +24,7 @@ Importa archivos `.gpx`, `.csv`, `.zip` o actividades de **Strava**, añade tus 
 
 Android 10+ &nbsp;·&nbsp; GPX / Strava / CSV &nbsp;·&nbsp; MP4 720p / 1080p HD &nbsp;·&nbsp; Sin root
 
-<a href="#caracteristicas">Características</a> &nbsp;·&nbsp; <a href="#instalacion">Instalación APK</a> &nbsp;·&nbsp; <a href="#privacidad">Privacidad</a> &nbsp;·&nbsp; <a href="https://github.com/fexpositog-lab/3d-track-releases/releases">Historial de versiones</a>
+<a href="#video-demo">Vídeo demo</a> &nbsp;·&nbsp; <a href="#capturas">Capturas</a> &nbsp;·&nbsp; <a href="#caracteristicas">Características</a> &nbsp;·&nbsp; <a href="#instalacion">Instalación APK</a> &nbsp;·&nbsp; <a href="https://github.com/fexpositog-lab/3d-track-releases/releases">Versiones</a>
 
 <br/>
 
@@ -41,6 +41,32 @@ Android 10+ &nbsp;·&nbsp; GPX / Strava / CSV &nbsp;·&nbsp; MP4 720p / 1080p HD
 <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat&logo=android&logoColor=white&labelColor=1F2937" alt="Android 10+" />
 <img src="https://img.shields.io/badge/Export-MP4_1080p_HD-38BDF8?style=flat&labelColor=1F2937" alt="Export MP4 1080p HD" />
 <img src="https://img.shields.io/badge/Privacidad-IndexedDB_Local-64748B?style=flat&labelColor=1F2937" alt="Privacidad Local" />
+
+<br/><br/>
+
+<a id="video-demo"></a>
+<a href="https://raw.githubusercontent.com/fexpositog-lab/3d-track-releases/media/demo-3d-track.mp4">
+  <img src="assets/video-demo-poster.jpg" alt="Ver vídeo demostrativo de 3D Track (MP4)" width="100%" />
+</a>
+
+<sub>Pulsa la imagen para reproducir o descargar el vídeo demostrativo en MP4 (35 MB).</sub>
+
+</div>
+
+---
+
+<a id="capturas"></a>
+## Capturas de pantalla
+
+<div align="center">
+
+| Estudio 3D (9:16 + pulso) | Historial y modo Fantasma | Mapas, estilos y privacidad |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/01-estudio-3d.jpg" alt="Estudio 3D" width="240" /> | <img src="assets/screenshots/02-historial.jpg" alt="Historial de Rutas" width="240" /> | <img src="assets/screenshots/03-mapas-estilos.jpg" alt="Mapas y estilos" width="240" /> |
+
+| Exportación MP4 1080p HD | Nuevo Track e importación | Perfil e invitaciones (+2 vídeos) |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/04-exportacion-mp4.jpg" alt="Exportación MP4" width="240" /> | <img src="assets/screenshots/05-nuevo-track.jpg" alt="Nuevo Track" width="240" /> | <img src="assets/screenshots/06-invitaciones.jpg" alt="Perfil e invitaciones" width="240" /> |
 
 </div>
 
