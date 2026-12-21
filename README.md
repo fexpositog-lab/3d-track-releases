@@ -47,11 +47,11 @@ Android 10+ &nbsp;·&nbsp; GPX / Strava / CSV &nbsp;·&nbsp; MP4 720p / 1080p HD
 <br/><br/>
 
 <a id="video-demo"></a>
-<a href="https://raw.githubusercontent.com/fexpositog-lab/3d-track-releases/media/demo-3d-track.mp4">
+<a href="https://fexpositog-lab.github.io/3d-track-releases/">
   <img src="assets/video-demo-poster.jpg" alt="Ver vídeo demostrativo de 3D Track (MP4)" width="100%" />
 </a>
 
-<sub>Pulsa la imagen para reproducir o descargar el vídeo demostrativo en MP4 (35 MB).</sub>
+<sub>Pulsa la imagen o <a href="https://fexpositog-lab.github.io/3d-track-releases/">Ver demo (MP4)</a> para reproducir el vídeo en streaming (Ruta Torrelles · 1:03 · 8,7 MB) sin descargarlo.</sub>
 
 </div>
 
